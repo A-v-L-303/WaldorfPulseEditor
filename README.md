@@ -36,11 +36,23 @@ TASK.md             Priorisierte Themenliste
 
 ## Dokumentation
 
-Die fachliche Planung — Projektziel, Funktionsumfang A1–A17 und die vollständig aufbereiteten
-Gerätegrundlagen aus dem Bedienhandbuch (Klangparameter, Controller-Zuordnung, SysEx-Dump-Formate)
-— liegt im Planungs-Wiki unter `02 Wiki/Waldorf Pulse Editor Wiki/wiki/`. Das Wiki ist die
-verbindliche fachliche Quelle.
+Die fachliche Planung und die vollständig aufbereiteten Gerätegrundlagen aus dem Bedienhandbuch
+liegen im [Wiki dieses Repositories](https://github.com/A-v-L-303/WaldorfPulseEditor/wiki).
+Das Wiki ist die verbindliche fachliche Quelle.
 
-Das Arbeitsmodell ist in `03 Ressourcen/leitfaden-zusammenarbeit-mit-claude-code.md` beschrieben.
+| Thema | Seite |
+|---|---|
+| Projektziel | [projektziel](https://github.com/A-v-L-303/WaldorfPulseEditor/wiki/projektziel) |
+| Funktionsumfang A1–A17 inkl. offener Punkte | [anforderungen](https://github.com/A-v-L-303/WaldorfPulseEditor/wiki/anforderungen) |
+| Überblick über das Gerät | [pulse-hardware-uebersicht](https://github.com/A-v-L-303/WaldorfPulseEditor/wiki/pulse-hardware-uebersicht) |
+| MIDI-Steuerung | [midi-steuerung](https://github.com/A-v-L-303/WaldorfPulseEditor/wiki/midi-steuerung) |
+| Controller-Nummern je Klangparameter | [midi-controller-zuordnung](https://github.com/A-v-L-303/WaldorfPulseEditor/wiki/midi-controller-zuordnung) |
+| SysEx-Dump-Formate | [sysex-program-dump](https://github.com/A-v-L-303/WaldorfPulseEditor/wiki/sysex-program-dump) · [sysex-program-bulk-dump](https://github.com/A-v-L-303/WaldorfPulseEditor/wiki/sysex-program-bulk-dump) · [sysex-dump-requests](https://github.com/A-v-L-303/WaldorfPulseEditor/wiki/sysex-dump-requests) |
+| Begriffe | [glossar](https://github.com/A-v-L-303/WaldorfPulseEditor/wiki/glossar) |
 
-Beide liegen außerhalb dieses Repositories im übergeordneten Projektverzeichnis.
+Die Klangparameter im Einzelnen — Oszillatoren, Mischer, Filter, VCA, Hüllkurven, LFOs,
+Modulationsmatrix, Arpeggiator, Globalparameter — sind als eigene Wiki-Seiten dokumentiert; das
+Inhaltsverzeichnis steht auf der [Startseite des Wikis](https://github.com/A-v-L-303/WaldorfPulseEditor/wiki).
+
+Das Arbeitsmodell für die Zusammenarbeit mit Claude Code ist in `CLAUDE.md` zusammengefasst. Der
+ausführliche Leitfaden dazu ist noch nicht ins Wiki aufgenommen.
