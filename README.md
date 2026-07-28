@@ -54,5 +54,17 @@ Die Klangparameter im Einzelnen — Oszillatoren, Mischer, Filter, VCA, Hüllkur
 Modulationsmatrix, Arpeggiator, Globalparameter — sind als eigene Wiki-Seiten dokumentiert; das
 Inhaltsverzeichnis steht auf der [Startseite des Wikis](https://github.com/A-v-L-303/WaldorfPulseEditor/wiki).
 
-Das Arbeitsmodell für die Zusammenarbeit mit Claude Code ist in `CLAUDE.md` zusammengefasst. Der
-ausführliche Leitfaden dazu ist noch nicht ins Wiki aufgenommen.
+Das Arbeitsmodell für die Zusammenarbeit mit Claude Code ist in [CLAUDE.md](CLAUDE.md)
+zusammengefasst. Der ausführliche Leitfaden dazu ist als eigener Wiki-Bereich „Arbeitsweise"
+aufgenommen:
+
+| Thema | Seite |
+|---|---|
+| Einstieg ins Arbeitsmodell | [leitfaden-zusammenarbeit-mit-claude-code](https://github.com/A-v-L-303/WaldorfPulseEditor/wiki/leitfaden-zusammenarbeit-mit-claude-code) |
+| Plan Mode, Freigaberegel, Permissions | [plan-mode-und-freigaben](https://github.com/A-v-L-303/WaldorfPulseEditor/wiki/plan-mode-und-freigaben) |
+| Rollen der Subagenten | [subagenten](https://github.com/A-v-L-303/WaldorfPulseEditor/wiki/subagenten) |
+| Ablauf von der Einrichtung bis zum Abschluss | [arbeitsablauf-phasen](https://github.com/A-v-L-303/WaldorfPulseEditor/wiki/arbeitsablauf-phasen) |
+
+Die Einstiegsseite verlinkt die übrigen Seiten des Bereichs — Repository-Einrichtung,
+`CLAUDE.md` als Projektanweisung, verbotene Aktionen, Skills und Commands, `TASK.md` und den
+Aufbau eines Arbeits-Prompts.

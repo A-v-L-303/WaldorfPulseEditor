@@ -20,7 +20,7 @@ anderen Dokumentation; Abweichungen werden trotzdem gemeldet, nicht stillschweig
 | Funktionsumfang A1–A17 inkl. „Offene Punkte" | `../../02 Wiki/Waldorf Pulse Editor Wiki/wiki/Projektplanung/anforderungen.md` |
 | Klangparameter des Geräts | `../../02 Wiki/Waldorf Pulse Editor Wiki/wiki/Geraet/` |
 | Controller-Nummern, SysEx-Dump-Formate | `../../02 Wiki/Waldorf Pulse Editor Wiki/wiki/MIDI-Implementierung/` |
-| Arbeitsmodell (ausführlich) | `../../03 Ressourcen/leitfaden-zusammenarbeit-mit-claude-code.md` |
+| Arbeitsmodell (ausführlich) | [leitfaden-zusammenarbeit-mit-claude-code](https://github.com/A-v-L-303/WaldorfPulseEditor/wiki/leitfaden-zusammenarbeit-mit-claude-code) im Wiki, Bereich „Arbeitsweise" |
 
 ## Projektstatus
 
