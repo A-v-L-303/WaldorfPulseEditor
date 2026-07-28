@@ -26,8 +26,8 @@ freigegebener Prompt  ↕  tatsächlicher Diff  ↕  Tests  ↕  Dokumentation
 - **Tests**: Happy Path, Validierung, Randfälle, Fehlerbehandlung. Laufen sie tatsächlich? Gibt es
   Tests, oder wird ihre Existenz nur behauptet?
 - **Fachliche Korrektheit**: Stimmen Controller-Nummern, Wertebereiche und SysEx-Byte-Formate mit
-  den Wiki-Seiten unter `../../02 Wiki/Waldorf Pulse Editor Wiki/wiki/MIDI-Implementierung/` und
-  `wiki/Geraet/` überein?
+  den Wiki-Seiten `midi-controller-zuordnung`, `midi-steuerung`, den `sysex-*`-Seiten und den
+  Geräte-Seiten (https://github.com/A-v-L-303/WaldorfPulseEditor/wiki) überein?
 - **Offene Punkte**: Wurde eine offene Projektentscheidung (MIDI-Bibliothek, Architektur,
   .NET-Version, A7, A16) stillschweigend durch eine Annahme geschlossen?
 - **Dokumentation**: Bildet sie den tatsächlichen Stand ab?

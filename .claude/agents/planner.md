@@ -37,7 +37,8 @@ Freigegebene Prompts werden unter `docs/prompts/` archiviert.
   Teststrategie) bleiben offen. Wenn ein Schritt eine dieser Entscheidungen voraussetzt, benenne
   das als Blocker, statt eine Annahme zu treffen.
 - Fachliche Werte — Controller-Nummern, Wertebereiche, SysEx-Byte-Formate — werden aus den
-  Wiki-Seiten unter `../../02 Wiki/Waldorf Pulse Editor Wiki/wiki/MIDI-Implementierung/` und
-  `wiki/Geraet/` übernommen, niemals geschätzt.
+  Wiki-Seiten `midi-controller-zuordnung`, `midi-steuerung`, den `sysex-*`-Seiten und den
+  Geräte-Seiten (https://github.com/A-v-L-303/WaldorfPulseEditor/wiki) übernommen, niemals
+  geschätzt.
 - Prüfungen am echten Gerät (A4, A17, MIDI-Durchstich) gehören ausdrücklich als manuelle Prüfung
   des Menschen in die Verifikation.

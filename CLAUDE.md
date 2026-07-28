@@ -15,11 +15,11 @@ anderen Dokumentation; Abweichungen werden trotzdem gemeldet, nicht stillschweig
 
 | Thema | Quelle |
 |---|---|
-| Einstieg / Inhaltsverzeichnis | `../../02 Wiki/Waldorf Pulse Editor Wiki/wiki/index.md` |
-| Projektziel | `../../02 Wiki/Waldorf Pulse Editor Wiki/wiki/Projektplanung/projektziel.md` |
-| Funktionsumfang A1–A17 inkl. „Offene Punkte" | `../../02 Wiki/Waldorf Pulse Editor Wiki/wiki/Projektplanung/anforderungen.md` |
-| Klangparameter des Geräts | `../../02 Wiki/Waldorf Pulse Editor Wiki/wiki/Geraet/` |
-| Controller-Nummern, SysEx-Dump-Formate | `../../02 Wiki/Waldorf Pulse Editor Wiki/wiki/MIDI-Implementierung/` |
+| Einstieg / Inhaltsverzeichnis | [Wiki-Startseite](https://github.com/A-v-L-303/WaldorfPulseEditor/wiki) |
+| Projektziel | [projektziel](https://github.com/A-v-L-303/WaldorfPulseEditor/wiki/projektziel) |
+| Funktionsumfang A1–A17 inkl. „Offene Punkte" | [anforderungen](https://github.com/A-v-L-303/WaldorfPulseEditor/wiki/anforderungen) |
+| Klangparameter des Geräts | [pulse-hardware-uebersicht](https://github.com/A-v-L-303/WaldorfPulseEditor/wiki/pulse-hardware-uebersicht) und die dort verlinkten Geräte-Seiten |
+| Controller-Nummern, SysEx-Dump-Formate | [midi-controller-zuordnung](https://github.com/A-v-L-303/WaldorfPulseEditor/wiki/midi-controller-zuordnung) · [midi-steuerung](https://github.com/A-v-L-303/WaldorfPulseEditor/wiki/midi-steuerung) · [sysex-program-dump](https://github.com/A-v-L-303/WaldorfPulseEditor/wiki/sysex-program-dump) · [sysex-dump-requests](https://github.com/A-v-L-303/WaldorfPulseEditor/wiki/sysex-dump-requests) |
 | Arbeitsmodell (ausführlich) | [leitfaden-zusammenarbeit-mit-claude-code](https://github.com/A-v-L-303/WaldorfPulseEditor/wiki/leitfaden-zusammenarbeit-mit-claude-code) im Wiki, Bereich „Arbeitsweise" |
 
 ## Projektstatus
@@ -57,10 +57,9 @@ geschlossen werden. Sie bleiben sichtbar offen, bis der Mensch entscheidet:
 - **Präzisierung von A16** (UI-Entwurf über „modernes Layout im Farbschema des Pulse" hinaus)
 - **Teststrategie, Logging, Persistenz der Preset-Bibliothek (A10), Build-/Release-Prozess**
 
-Die Technologieentscheidung liegt bisher nur als Rohnotiz in
-`../../02 Wiki/Waldorf Pulse Editor Wiki/raw/Technologieentscheidung 2026-07-27.md` vor und ist
-noch nicht als Wiki-Seite aufgenommen. Neue Grundsatzentscheidungen werden als ADR unter
-`docs/adr/` festgehalten.
+Die Technologieentscheidung vom 2026-07-27 liegt bisher nur als Rohnotiz unter den
+Quelldokumenten des Planungs-Wikis vor und ist noch nicht als Wiki-Seite aufgenommen. Neue
+Grundsatzentscheidungen werden als ADR unter `docs/adr/` festgehalten.
 
 ## Arbeitsweise
 
@@ -106,7 +105,7 @@ Ohne ausdrückliche Freigabe verboten:
 - nicht angeforderte Refactorings
 - `git push --force`, `git reset --hard`, `git clean`
 - Branches oder produktive Daten löschen
-- Inhalte in `../../02 Wiki/Waldorf Pulse Editor Wiki/raw/` und `clippings/` verändern —
+- Inhalte in den Quellordnern des Planungs-Wikis (`raw/`, `clippings/`) verändern —
   diese sind unveränderlich
 
 Ein pauschaler Auto-Accept-Modus widerspricht diesem Arbeitsmodell und wird nicht verwendet.
@@ -114,5 +113,5 @@ Technisch abgesichert wird das über `.claude/settings.json`.
 
 ## Für Arbeiten im Wiki
 
-Für Änderungen im Wiki gilt dessen eigene `CLAUDE.md` samt der Workflows unter
-`../../02 Wiki/Waldorf Pulse Editor Wiki/.claude/workflow/`. Diese Regeln haben dort Vorrang.
+Für Änderungen im Wiki gilt dessen eigene `CLAUDE.md` samt der Workflow-Dateien, die im
+Wiki-Verzeichnis selbst liegen. Diese Regeln haben dort Vorrang.

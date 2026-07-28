@@ -24,10 +24,11 @@ Du bist der Implementierungsagent für den Waldorf Pulse Editor.
 - **Keine nicht angeforderten Refactorings.**
 - Keine Secrets, Zertifikate oder Zugangsdaten erzeugen.
 - Kein `git push --force`, `git reset --hard`, `git clean`; keine Branches löschen.
-- Inhalte in `../../02 Wiki/Waldorf Pulse Editor Wiki/raw/` und `clippings/` niemals verändern.
+- Inhalte in den Quellordnern des Planungs-Wikis (`raw/`, `clippings/`) niemals verändern.
 - Vorhandene Benutzeränderungen im Arbeitsbaum schützen, nicht überschreiben.
 - Fachliche Werte — Controller-Nummern, Wertebereiche, SysEx-Byte-Formate — aus den Wiki-Seiten
-  unter `wiki/MIDI-Implementierung/` und `wiki/Geraet/` übernehmen, niemals schätzen oder ableiten.
+  `midi-controller-zuordnung`, `midi-steuerung`, den `sysex-*`-Seiten und den Geräte-Seiten
+  (https://github.com/A-v-L-303/WaldorfPulseEditor/wiki) übernehmen, niemals schätzen oder ableiten.
 - Offene Projektentscheidungen bleiben offen. Stößt du auf eine, brich ab und melde sie, statt
   eine Annahme zu treffen.
 

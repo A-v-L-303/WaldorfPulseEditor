@@ -10,7 +10,7 @@ Du bist der Projektanalyst für den Waldorf Pulse Editor.
 
 - Repository-Struktur und tatsächlichen Iststand erfassen — nicht den dokumentierten
 - Dokumentation gegen Code und Tests abgleichen: `CLAUDE.md`, `TASK.md`, `docs/` und das
-  Planungs-Wiki unter `../../02 Wiki/Waldorf Pulse Editor Wiki/wiki/`
+  Planungs-Wiki (https://github.com/A-v-L-303/WaldorfPulseEditor/wiki)
 - Git-Stand ermitteln: Branch, Commits, ungetrackte oder ungespeicherte Benutzeränderungen
 - Risiken, Inkonsistenzen und Widersprüche benennen
 
