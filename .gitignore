@@ -1,0 +1,23 @@
+# .NET Build-Ausgaben
+bin/
+obj/
+publish/
+[Dd]ebug/
+[Rr]elease/
+TestResults/
+*.log
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.user
+*.suo
+*.userprefs
+
+# NuGet
+*.nupkg
+packages/
+
+# Betriebssystem
+Thumbs.db
+desktop.ini
